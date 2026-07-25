@@ -1,0 +1,18 @@
+[
+    {
+        "role": "user",
+        "content": "hy"
+    },
+    {
+        "role": "assistant",
+        "content": "Hello! How can I help you today?"
+    },
+    {
+        "role": "user",
+        "content": "wwe"
+    },
+    {
+        "role": "assistant",
+        "content": "WWE stands for **World Wrestling Entertainment**.\n\nIt is an American professional wrestling promotion based in Stamford, Connecticut. It's the largest wrestling promotion in the world, known for its unique blend of athleticism, storytelling, and showmanship, often referred to as \"sports entertainment.\"\n\nKey aspects of WWE include:\n\n*   **Shows:** Weekly television programs like Monday Night Raw, Friday Night SmackDown, and NXT.\n*   **Major Events:** Annual pay-per-view (or premium live event) spectacles such as WrestleMania, Royal Rumble, SummerSlam, and Survivor Series.\n*   **Superstars:** A roster of male and female wrestlers (often called \"superstars\") who perform in various matches and storylines.\n*   **Championships:** Various titles that wrestlers compete for, including the Undisputed WWE Universal Championship, WWE Women's Championship, Intercontinental Championship, United States Championship, Tag Team Championships, and NXT titles.\n*   **History:** WWE has a rich and long history, tracing its roots back to the Capitol Wrestling Corporation founded in the 1950s. It rose to global prominence under the leadership of Vince McMahon.\n*   **Corporate Structure:** In 2023, WWE merged with the Ultimate Fighting Championship (UFC) to form **TKO Group Holdings**, a new publicly traded company majority-owned by Endeavor.\n\n**What about WWE are you interested in?** Are you looking for:\n\n*   Current champions?\n*   Upcoming events?\n*   Specific wrestlers?\n*   Its history?\n*   News?\n*   Something else?"
+    }
+]
